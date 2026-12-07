@@ -60,3 +60,62 @@ body {
     font-size: 0.9rem;
     margin: 0.3rem 0 0;
 }
+
+.ryhma {
+    border: 2px solid var(--ohje);
+    border-radius: 4px;
+    padding: 1rem;
+    margin: 0 0 1.5rem;
+}
+
+.ryhma legend {
+    font-weight: bold;
+    padding: 0 0.4rem;
+}
+
+.valinta {
+    display: block;
+    margin-bottom: 0.4rem;
+}
+
+.valinta input {
+    margin-right: 0.5rem;
+    accent-color: var(--nappi);
+}
+
+.kentta input:focus,
+.kentta select:focus,
+.kentta textarea:focus {
+    outline: 3px solid var(--nappi);
+    outline-offset: 1px;
+}
+
+#laheta {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: var(--nappi);
+    color: var(--teksti-vaalea);
+    border: none;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#laheta:hover {
+    background-color: var(--nappi-hover);
+}
+
+#viesti {
+    background-color: var(--lomake);
+    padding: 1rem;
+    border-radius: 8px;
+    margin-top: 1rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+#viesti:empty {
+    display: none;
+}
