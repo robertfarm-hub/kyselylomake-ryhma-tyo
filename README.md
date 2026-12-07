@@ -1,6 +1,6 @@
 # Kyselylomake – ryhmätyö
 
-Sivu: https://robertfarm-hub.github.io/kyselylomake-ryhm-ty-/
+Sivu: Sivu: https://robertfarm-hub.github.io/kyselylomake-ryhma-tyo/
 
 ## Työnjako
 | Tekijä | Osa-alue | Tiedosto |
