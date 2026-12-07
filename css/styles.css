@@ -1,5 +1,6 @@
 :root {
     --tausta: #113B51;
+    --tausta-tumma: #032436;
     --lomake: #FFE8AA;
     --teksti: #032436;
     --teksti-vaalea: #FFE8AA;
@@ -9,7 +10,8 @@
 }
 
 body {
-    background-color: var(--tausta);
+    background: linear-gradient(180deg, var(--tausta), var(--tausta-tumma));
+    min-height: 100vh;
     color: var(--teksti);
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
@@ -31,6 +33,7 @@ body {
     background-color: var(--lomake);
     padding: 2rem;
     border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
 }
 
 .kentta {
@@ -101,10 +104,13 @@ body {
     font-size: 1.1rem;
     font-weight: bold;
     cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.2s, transform 0.2s;
 }
 
 #laheta:hover {
     background-color: var(--nappi-hover);
+    transform: translateY(-2px);
 }
 
 #viesti {
