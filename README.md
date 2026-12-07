@@ -1,7 +1,6 @@
 # Kyselylomake – ryhmätyö
 
-## Aihe
-Päätetään yhdessä.
+Sivu: https://robertfarm-hub.github.io/kyselylomake-ryhm-ty-/
 
 ## Työnjako
 | Tekijä | Osa-alue | Tiedosto |
@@ -10,9 +9,6 @@ Päätetään yhdessä.
 | Roope | CSS | css/styles.css |
 | Bohdan | JavaScript | js/script.js |
 
-Kukin muokkaa vain omaa tiedostoaan.
-**Älkää lisätkö tai muuttako luokkia tai id:itä kertomatta muille.**
-
 ## Luokkakartta
 | Luokka / id | Elementti | Mitä sisällä |
 |---|---|---|
@@ -20,9 +16,10 @@ Kukin muokkaa vain omaa tiedostoaan.
 | `#otsikko` | h1 | – |
 | `#kuvaus` | p | – |
 | `#kyselylomake` | form | kentät, ryhmät ja lähetysnappi |
-| `kentta` | div | yksi label + input / select / textarea + `ohje` |
+| `kentta` | section | yksi label + input / select / textarea + `ohje` |
 | `ohje` | p | kentän ohjeteksti, kentän alla |
 | `ryhma` | fieldset | legend + useampi `valinta` |
+| `valintaryhma` | fieldset | lisäluokka `ryhma`-elementeille |
 | `valinta` | label | yksi radio tai checkbox + teksti |
 | `#laheta` | button | – |
 | `#viesti` | p | tyhjä, JS kirjoittaa tähän palautteen |
@@ -38,4 +35,4 @@ Kenttien id:t käyttäjätarinoiden mukaan: input `#nimi`, `#email`, `#ika`, sel
 - CSS: `<link rel="stylesheet" href="css/styles.css">`
 - JS: `<script src="js/script.js" defer></script>`
 - Lomake: `<form id="kyselylomake" onsubmit="return tarkista()">`
-- `tarkista()` palauttaa `false`, jos sähköposti on virheellinen.
+- `tarkista()` tarkistaa kentät järjestyksessä ja kirjoittaa ensimmäisen virheen tai kiitosviestin `#viesti`-elementtiin. Se palauttaa aina `false`, joten lomake ei lähde palvelimelle.
